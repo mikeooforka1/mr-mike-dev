@@ -51,21 +51,21 @@ const PhilosophySection = () => {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 items-stretch">
           {philosophyPrinciples?.map((principle, index) => (
             <div
               key={index}
-              className="group bg-card rounded-xl p-6 md:p-8 border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
+              className="group bg-card rounded-xl p-6 md:p-8 border border-border hover:border-primary/50 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 h-full flex flex-col min-h-0"
             >
               <div className="flex items-start gap-4 mb-4">
                 <div className="flex-shrink-0 w-12 h-12 md:w-14 md:h-14 rounded-lg bg-primary/10 flex items-center justify-center group-hover:bg-primary/20 transition-colors duration-300">
                   <Icon name={principle?.icon} size={24} className="text-primary md:w-7 md:h-7" />
                 </div>
-                <h3 className="text-lg md:text-xl font-bold font-heading text-foreground">
+                <h3 className="text-lg md:text-xl font-bold font-heading text-foreground break-words w-full">
                   {principle?.title}
                 </h3>
               </div>
-              <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
+              <p className="text-sm md:text-base text-muted-foreground leading-relaxed break-words w-full flex-1 overflow-auto">
                 {principle?.description}
               </p>
             </div>

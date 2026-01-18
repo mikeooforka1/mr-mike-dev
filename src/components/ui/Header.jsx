@@ -23,26 +23,32 @@ const Header = () => {
   return (
     <>
       <header className="fixed top-0 left-0 right-0 z-40 bg-card shadow-md">
-        <div className="flex items-center justify-between h-16 px-4 lg:px-8">
+        <div className="flex items-center justify-between h-16 px-2 sm:px-4 lg:px-8 gap-x-2 sm:gap-x-4">
           <Link 
             to="/homepage" 
-            className="flex items-center gap-3 transition-transform duration-300 hover:scale-105"
+            className="flex items-center gap-x-2 sm:gap-x-3 md:gap-x-4 transition-transform duration-300 hover:scale-105"
           >
-            <div className="flex items-center justify-center w-10 h-10 rounded-lg bg-primary/10">
-              <Icon name="Code2" size={24} color="var(--color-primary)" />
+            <div className="flex items-center justify-center w-8 h-8 sm:w-10 sm:h-10 rounded-lg bg-primary/10">
+              <Icon name="Code2" size={20} color="var(--color-primary)" />
             </div>
-            <span className="text-xl font-bold font-heading text-foreground">
+            <img
+              src="/assets/images/my-pic6.png"
+              alt="Mr. Mike DEV"
+              className="w-8 h-8 sm:w-9 sm:h-9 md:w-11 md:h-11 rounded-full object-cover border-2 border-primary shadow-sm"
+            />
+            <span className="text-base sm:text-lg md:text-xl font-bold font-heading text-foreground whitespace-nowrap">
               MikeDev Pro
             </span>
           </Link>
 
+          {/* Desktop Navigation */}
           <nav className="hidden lg:flex items-center gap-1">
             {navigationItems?.map((item) => (
               <Link
                 key={item?.path}
                 to={item?.path}
                 className={`
-                  flex items-center gap-2 px-4 py-2 rounded-lg font-medium transition-all duration-300
+                  flex items-center gap-2 px-3 py-2 rounded-lg font-medium transition-all duration-300
                   ${isActivePath(item?.path)
                     ? 'bg-primary text-primary-foreground'
                     : 'text-muted-foreground hover:text-foreground hover:bg-muted'
@@ -55,38 +61,44 @@ const Header = () => {
             ))}
           </nav>
 
-          <div className="hidden lg:flex items-center gap-3">
+          {/* Desktop CTA */}
+          <div className="hidden lg:flex items-center gap-2 sm:gap-3">
             <Link
               to="/technical-blog"
-              className="flex items-center gap-2 px-4 py-2 rounded-lg font-medium text-muted-foreground hover:text-foreground hover:bg-muted transition-all duration-300"
+              className="flex items-center gap-2 px-3 py-2 rounded-lg font-medium text-muted-foreground hover:text-foreground hover:bg-muted transition-all duration-300"
             >
               <Icon name="BookOpen" size={18} />
               <span>Blog</span>
             </Link>
             <Link
               to="/contact"
-              className="px-6 py-2 rounded-lg font-cta font-bold bg-primary text-primary-foreground hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300"
+              className="px-4 py-2 rounded-lg font-cta font-bold bg-primary text-primary-foreground hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300"
             >
               Start Project
             </Link>
           </div>
 
+          {/* Mobile Menu Button */}
           <button
             onClick={toggleMobileMenu}
-            className="lg:hidden p-2 rounded-lg text-foreground hover:bg-muted transition-colors duration-300"
+            className="lg:hidden p-2 rounded-lg text-foreground hover:bg-muted transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-primary"
             aria-label="Toggle mobile menu"
           >
-            <Icon name={isMobileMenuOpen ? 'X' : 'Menu'} size={24} />
+            <Icon name={isMobileMenuOpen ? 'X' : 'Menu'} size={28} />
           </button>
         </div>
       </header>
+
+      {/* Mobile Menu */}
       {isMobileMenuOpen && (
         <div className="fixed inset-0 z-50 lg:hidden">
+          {/* Overlay */}
           <div 
-            className="absolute inset-0 bg-background"
+            className="absolute inset-0 bg-black/40 backdrop-blur-sm"
             onClick={toggleMobileMenu}
           />
-          <div className="absolute top-0 right-0 w-full max-w-sm h-full bg-card shadow-lg animate-slide-in-right">
+          {/* Slide-in Menu */}
+          <div className="absolute top-0 right-0 w-full max-w-xs sm:max-w-sm h-full bg-card shadow-lg animate-slide-in-right">
             <div className="flex items-center justify-between h-16 px-4 border-b border-border">
               <span className="text-lg font-bold font-heading text-foreground">
                 Menu
