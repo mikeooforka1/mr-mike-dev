@@ -31,11 +31,11 @@ const Footer = () => {
                 <Icon name="Code2" size={24} color="var(--color-primary)" />
               </div>
               <span className="text-xl font-bold font-heading text-foreground">
-                MikeDev Pro
+                Mr Mike Technologies
               </span>
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed">
-              Production-ready problem solver bridging technical excellence with business acumen. Building scalable solutions for growth-stage startups and enterprise clients.
+              Full Stack Software Developer delivering robust, scalable, and innovative solutions for startups and enterprises. Bridging technical expertise with business value at Mr Mike Technologies.
             </p>
           </div>
 
@@ -122,7 +122,7 @@ const Footer = () => {
         <div className="pt-8 border-t border-border">
           <div className="flex flex-col md:flex-row items-center justify-between gap-4">
             <p className="text-sm text-muted-foreground">
-              © {currentYear} MikeDev Pro. All rights reserved.
+              © {currentYear} Mr Mike Technologies. All rights reserved.
             </p>
             <div className="flex items-center gap-6">
               <Link

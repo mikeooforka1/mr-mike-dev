@@ -20,226 +20,216 @@ const Portfolio = () => {
   const [showTimeline, setShowTimeline] = useState(false);
 
   const projects = [
-  {
-    id: 1,
-    title: "FinTech Payment Gateway",
-    description: "Enterprise-grade payment processing system handling $2M+ daily transactions with 99.99% uptime and PCI DSS compliance",
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_166c1463e-1767094845288.png",
-    imageAlt: "Modern financial technology dashboard displaying real-time payment analytics with blue and green data visualizations on dark interface",
-    industry: "FinTech",
-    type: "Web Application",
-    complexity: "Enterprise",
-    technologies: ["React", "Node.js", "PostgreSQL", "Redis", "AWS", "Stripe API"],
-    metrics: [
-    { value: "$2M+", label: "Daily Volume" },
-    { value: "99.99%", label: "Uptime" },
-    { value: "50ms", label: "Response Time" }],
-
-    year: "2024",
-    featured: true,
-    isNew: true,
-    liveUrl: "https://example.com"
-  },
-  {
-    id: 2,
-    title: "Healthcare Patient Portal",
-    description: "HIPAA-compliant patient management system serving 50,000+ users with telemedicine integration and real-time appointment scheduling",
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_1764b2c2a-1764663845672.png",
-    imageAlt: "Healthcare professional using tablet device showing patient records interface with medical charts and appointment calendar in modern clinic setting",
-    industry: "Healthcare",
-    type: "Web Application",
-    complexity: "Enterprise",
-    technologies: ["Next.js", "TypeScript", "MongoDB", "Socket.io", "Twilio", "HIPAA"],
-    metrics: [
-    { value: "50K+", label: "Active Users" },
-    { value: "95%", label: "Satisfaction" },
-    { value: "40%", label: "Cost Reduction" }],
-
-    year: "2024",
-    featured: true,
-    liveUrl: "https://example.com"
-  },
-  {
-    id: 3,
-    title: "E-Commerce Marketplace",
-    description: "Multi-vendor marketplace platform with AI-powered recommendations, processing 10,000+ orders monthly with automated inventory management",
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_1eb7c1cb3-1764655134961.png",
-    imageAlt: "E-commerce shopping interface showing product grid with colorful items, shopping cart icon, and promotional banners on laptop screen",
-    industry: "E-Commerce",
-    type: "Web Application",
-    complexity: "Complex",
-    technologies: ["React", "Django", "PostgreSQL", "Elasticsearch", "Stripe", "AWS S3"],
-    metrics: [
-    { value: "10K+", label: "Monthly Orders" },
-    { value: "35%", label: "Conversion Rate" },
-    { value: "2.5s", label: "Page Load" }],
-
-    year: "2024",
-    liveUrl: "https://example.com"
-  },
-  {
-    id: 4,
-    title: "EdTech Learning Platform",
-    description: "Interactive online learning platform with video streaming, live classes, and progress tracking serving 25,000+ students globally",
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_1e32c9d5e-1766805495998.png",
-    imageAlt: "Student using laptop for online learning with video conference interface showing instructor and course materials in bright study room",
-    industry: "Education",
-    type: "Web Application",
-    complexity: "Complex",
-    technologies: ["Vue.js", "Node.js", "MySQL", "WebRTC", "AWS CloudFront", "Zoom API"],
-    metrics: [
-    { value: "25K+", label: "Students" },
-    { value: "92%", label: "Completion Rate" },
-    { value: "4.8/5", label: "Rating" }],
-
-    year: "2023",
-    featured: true,
-    liveUrl: "https://example.com"
-  },
-  {
-    id: 5,
-    title: "Real Estate CRM",
-    description: "Comprehensive property management system with virtual tours, automated lead nurturing, and analytics dashboard for 500+ agents",
-    image: "https://images.unsplash.com/photo-1644123073553-e8452bba7458",
-    imageAlt: "Modern luxury house exterior with large windows and landscaped garden displayed on real estate listing website interface",
-    industry: "Real Estate",
-    type: "Web Application",
-    complexity: "Medium",
-    technologies: ["React", "Express", "MongoDB", "Mapbox", "Twilio", "SendGrid"],
-    metrics: [
-    { value: "500+", label: "Active Agents" },
-    { value: "60%", label: "Lead Conversion" },
-    { value: "3x", label: "Productivity" }],
-
-    year: "2023",
-    liveUrl: "https://example.com"
-  },
-  {
-    id: 6,
-    title: "SaaS Analytics Dashboard",
-    description: "Real-time business intelligence platform with custom reporting, data visualization, and API integrations for enterprise clients",
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_1ecd42800-1767033343981.png",
-    imageAlt: "Business analytics dashboard showing multiple colorful charts, graphs, and KPI metrics on large monitor in modern office environment",
-    industry: "SaaS",
-    type: "Web Application",
-    complexity: "Complex",
-    technologies: ["React", "Python", "PostgreSQL", "D3.js", "Redis", "Docker"],
-    metrics: [
-    { value: "1M+", label: "Data Points" },
-    { value: "100ms", label: "Query Time" },
-    { value: "99.9%", label: "Accuracy" }],
-
-    year: "2023",
-    liveUrl: "https://example.com"
-  },
-  {
-    id: 7,
-    title: "Restaurant Management System",
-    description: "All-in-one solution for restaurant operations including POS, inventory, staff scheduling, and customer loyalty program",
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_14b2bf197-1766490814463.png",
-    imageAlt: "Restaurant interior with elegant table settings and modern POS system tablet showing order management interface on counter",
-    industry: "Hospitality",
-    type: "Web Application",
-    complexity: "Medium",
-    technologies: ["Angular", "Node.js", "MySQL", "Socket.io", "Square API", "Twilio"],
-    metrics: [
-    { value: "200+", label: "Restaurants" },
-    { value: "45%", label: "Efficiency Gain" },
-    { value: "30%", label: "Cost Savings" }],
-
-    year: "2023",
-    liveUrl: "https://example.com"
-  },
-  {
-    id: 8,
-    title: "Fitness Tracking App",
-    description: "Mobile-first fitness platform with workout plans, nutrition tracking, and social features connecting 15,000+ fitness enthusiasts",
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_1f07f0639-1766818953212.png",
-    imageAlt: "Athletic person exercising in modern gym with smartphone displaying fitness tracking app showing workout progress and heart rate monitor",
-    industry: "Health & Fitness",
-    type: "Progressive Web App",
-    complexity: "Medium",
-    technologies: ["React", "Firebase", "PWA", "Chart.js", "Stripe", "Push Notifications"],
-    metrics: [
-    { value: "15K+", label: "Active Users" },
-    { value: "85%", label: "Retention" },
-    { value: "4.7/5", label: "App Rating" }],
-
-    year: "2022",
-    liveUrl: "https://example.com"
-  },
-  {
-    id: 9,
-    title: "Legal Document Automation",
-    description: "AI-powered legal document generation and management system reducing document preparation time by 70% for law firms",
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_1fbd42359-1764664074476.png",
-    imageAlt: "Professional lawyer reviewing legal documents on laptop with digital signature interface and case management system in modern law office",
-    industry: "Legal",
-    type: "Web Application",
-    complexity: "Complex",
-    technologies: ["Vue.js", "Python", "PostgreSQL", "NLP", "DocuSign API", "AWS Lambda"],
-    metrics: [
-    { value: "70%", label: "Time Saved" },
-    { value: "10K+", label: "Documents" },
-    { value: "99.5%", label: "Accuracy" }],
-
-    year: "2022",
-    liveUrl: "https://example.com"
-  },
-  {
-    id: 10,
-    title: "Event Management Platform",
-    description: "Comprehensive event planning and ticketing system with virtual event support, handling 500+ events annually",
-    image: "https://images.unsplash.com/photo-1726179205333-2007ae6418d2",
-    imageAlt: "Large conference hall with audience attending event showing stage presentation and mobile app interface for event check-in and networking",
-    industry: "Events",
-    type: "Web Application",
-    complexity: "Medium",
-    technologies: ["React", "Node.js", "MongoDB", "Stripe", "SendGrid", "QR Code"],
-    metrics: [
-    { value: "500+", label: "Events/Year" },
-    { value: "50K+", label: "Attendees" },
-    { value: "98%", label: "Check-in Rate" }],
-
-    year: "2022",
-    liveUrl: "https://example.com"
-  },
-  {
-    id: 11,
-    title: "Supply Chain Tracker",
-    description: "Real-time logistics and inventory management system with IoT integration tracking 100,000+ shipments monthly",
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_135ea089a-1764637482598.png",
-    imageAlt: "Warehouse interior with organized inventory shelves and worker using tablet showing supply chain tracking dashboard with shipment locations",
-    industry: "Logistics",
-    type: "Web Application",
-    complexity: "Enterprise",
-    technologies: ["React", "Java", "Oracle", "IoT", "Google Maps API", "Kafka"],
-    metrics: [
-    { value: "100K+", label: "Shipments" },
-    { value: "99.8%", label: "On-Time" },
-    { value: "25%", label: "Cost Reduction" }],
-
-    year: "2022",
-    liveUrl: "https://example.com"
-  },
-  {
-    id: 12,
-    title: "Social Media Dashboard",
-    description: "Multi-platform social media management tool with scheduling, analytics, and team collaboration features for agencies",
-    image: "https://img.rocket.new/generatedImages/rocket_gen_img_179a29bb3-1764669852473.png",
-    imageAlt: "Marketing professional analyzing social media metrics on multiple screens showing engagement graphs, post scheduler, and content calendar",
-    industry: "Marketing",
-    type: "Web Application",
-    complexity: "Complex",
-    technologies: ["React", "Node.js", "PostgreSQL", "Redis", "Social APIs", "Bull Queue"],
-    metrics: [
-    { value: "5K+", label: "Agencies" },
-    { value: "80%", label: "Time Saved" },
-    { value: "3x", label: "Engagement" }],
-
-    year: "2021",
-    liveUrl: "https://example.com"
-  }];
+    {
+      id: 1,
+      title: "Sode Professional Community",
+      description: "A modern social platform for professionals to connect, collaborate, and share industry insights. Sode enables networking, knowledge exchange, and community-driven growth with robust privacy and engagement features.",
+      image: "/assets/images/sode-logo.jpg",
+      imageAlt: "Sode Professional Community Logo - vibrant purple logo representing professional networking and collaboration",
+      industry: "Community",
+      type: "Web Application",
+      complexity: "Enterprise",
+      technologies: ["React", "Node.js", "PostgreSQL", "Redis", "AWS", "WebSockets"],
+      metrics: [
+        { value: "100K+", label: "Active Members" },
+        { value: "99.9%", label: "Uptime" },
+        { value: "1s", label: "Avg Response Time" }
+      ],
+      year: "2024",
+      featured: true,
+      isNew: true,
+      liveUrl: "https://sode.it.com"
+    },
+    {
+      id: 2,
+      title: "Annunciation Seminary Amaudara",
+      description: "A professional and modern school website for Annunciation Seminary Amaudara. The platform provides information about the school, academic programs, admissions, news, events, and a portal for students and staff. Designed for accessibility, engagement, and seamless communication within the school community.",
+      image: "/assets/images/asa-pic.jpg",
+      imageAlt: "Annunciation Seminary Amaudara - professional school website homepage with academic and community features",
+      industry: "Education",
+      type: "Web Application",
+      complexity: "Medium",
+      technologies: ["React", "Node.js", "MongoDB", "Express", "Bootstrap"],
+      metrics: [
+        { value: "1K+", label: "Students" },
+        { value: "24/7", label: "Online Access" },
+        { value: "100%", label: "Mobile Friendly" }
+      ],
+      year: "2024",
+      featured: true,
+      liveUrl: "https://annunciationseminaryamaudara.online"
+    },
+    {
+      id: 3,
+      title: "E-Commerce Marketplace",
+      description: "Multi-vendor marketplace platform with AI-powered recommendations, processing 10,000+ orders monthly with automated inventory management",
+      image: "https://img.rocket.new/generatedImages/rocket_gen_img_1eb7c1cb3-1764655134961.png",
+      imageAlt: "E-commerce shopping interface showing product grid with colorful items, shopping cart icon, and promotional banners on laptop screen",
+      industry: "E-Commerce",
+      type: "Web Application",
+      complexity: "Complex",
+      technologies: ["React", "Django", "PostgreSQL", "Elasticsearch", "Stripe", "AWS S3"],
+      metrics: [
+        { value: "10K+", label: "Monthly Orders" },
+        { value: "35%", label: "Conversion Rate" },
+        { value: "2.5s", label: "Page Load" }],
+      year: "2024",
+      liveUrl: "https://example.com"
+    },
+    {
+      id: 4,
+      title: "EdTech Learning Platform",
+      description: "Interactive online learning platform with video streaming, live classes, and progress tracking serving 25,000+ students globally",
+      image: "https://img.rocket.new/generatedImages/rocket_gen_img_1e32c9d5e-1766805495998.png",
+      imageAlt: "Student using laptop for online learning with video conference interface showing instructor and course materials in bright study room",
+      industry: "Education",
+      type: "Web Application",
+      complexity: "Complex",
+      technologies: ["Vue.js", "Node.js", "MySQL", "WebRTC", "AWS CloudFront", "Zoom API"],
+      metrics: [
+        { value: "25K+", label: "Students" },
+        { value: "92%", label: "Completion Rate" },
+        { value: "4.8/5", label: "Rating" }],
+      year: "2023",
+      featured: true,
+      liveUrl: "https://example.com"
+    },
+    {
+      id: 5,
+      title: "Goshen Prinath Academy",
+      description: "Comprehensive primary/seconadry school management system with student enrollment, parent communication, and academic performance tracking for Nigerian schools",
+      image: "/assets/images/goshen-pic.jpg",
+      imageAlt: "Modern luxury house exterior with large windows and landscaped garden displayed on real estate listing website interface",
+      industry: "A primary/seconadry school in nigeria",
+      type: "Web Application",
+      complexity: "Medium",
+      technologies: ["React", "Express", "MongoDB", "Mapbox", "Twilio", "SendGrid"],
+      metrics: [
+        { value: "500+", label: "Active Agents" },
+        { value: "60%", label: "Lead Conversion" },
+        { value: "3x", label: "Productivity" }],
+      year: "2023",
+      liveUrl: "https://goshenacademy.site"
+    },
+    {
+      id: 6,
+      title: "SaaS Analytics Dashboard",
+      description: "Real-time business intelligence platform with custom reporting, data visualization, and API integrations for enterprise clients",
+      image: "https://img.rocket.new/generatedImages/rocket_gen_img_1ecd42800-1767033343981.png",
+      imageAlt: "Business analytics dashboard showing multiple colorful charts, graphs, and KPI metrics on large monitor in modern office environment",
+      industry: "SaaS",
+      type: "Web Application",
+      complexity: "Complex",
+      technologies: ["React", "Python", "PostgreSQL", "D3.js", "Redis", "Docker"],
+      metrics: [
+        { value: "1M+", label: "Data Points" },
+        { value: "100ms", label: "Query Time" },
+        { value: "99.9%", label: "Accuracy" }],
+      year: "2023",
+      liveUrl: "https://example.com"
+    },
+    {
+      id: 7,
+      title: "Restaurant Management System",
+      description: "All-in-one solution for restaurant operations including POS, inventory, staff scheduling, and customer loyalty program",
+      image: "https://img.rocket.new/generatedImages/rocket_gen_img_14b2bf197-1766490814463.png",
+      imageAlt: "Restaurant interior with elegant table settings and modern POS system tablet showing order management interface on counter",
+      industry: "Hospitality",
+      type: "Web Application",
+      complexity: "Medium",
+      technologies: ["Angular", "Node.js", "MySQL", "Socket.io", "Square API", "Twilio"],
+      metrics: [
+        { value: "200+", label: "Restaurants" },
+        { value: "45%", label: "Efficiency Gain" },
+        { value: "30%", label: "Cost Savings" }],
+      year: "2023",
+      liveUrl: "https://example.com"
+    },
+    {
+      id: 8,
+      title: "Fitness Tracking App",
+      description: "Mobile-first fitness platform with workout plans, nutrition tracking, and social features connecting 15,000+ fitness enthusiasts",
+      image: "https://img.rocket.new/generatedImages/rocket_gen_img_1f07f0639-1766818953212.png",
+      imageAlt: "Athletic person exercising in modern gym with smartphone displaying fitness tracking app showing workout progress and heart rate monitor",
+      industry: "Health & Fitness",
+      type: "Progressive Web App",
+      complexity: "Medium",
+      technologies: ["React", "Firebase", "PWA", "Chart.js", "Stripe", "Push Notifications"],
+      metrics: [
+        { value: "15K+", label: "Active Users" },
+        { value: "85%", label: "Retention" },
+        { value: "4.7/5", label: "App Rating" }],
+      year: "2022",
+      liveUrl: "https://example.com"
+    },
+    {
+      id: 9,
+      title: "Legal Document Automation",
+      description: "AI-powered legal document generation and management system reducing document preparation time by 70% for law firms",
+      image: "https://img.rocket.new/generatedImages/rocket_gen_img_1fbd42359-1764664074476.png",
+      imageAlt: "Professional lawyer reviewing legal documents on laptop with digital signature interface and case management system in modern law office",
+      industry: "Legal",
+      type: "Web Application",
+      complexity: "Complex",
+      technologies: ["Vue.js", "Python", "PostgreSQL", "NLP", "DocuSign API", "AWS Lambda"],
+      metrics: [
+        { value: "70%", label: "Time Saved" },
+        { value: "10K+", label: "Documents" },
+        { value: "99.5%", label: "Accuracy" }],
+      year: "2022",
+      liveUrl: "https://example.com"
+    },
+    {
+      id: 10,
+      title: "Event Management Platform",
+      description: "Comprehensive event planning and ticketing system with virtual event support, handling 500+ events annually",
+      image: "https://images.unsplash.com/photo-1726179205333-2007ae6418d2",
+      imageAlt: "Large conference hall with audience attending event showing stage presentation and mobile app interface for event check-in and networking",
+      industry: "Events",
+      type: "Web Application",
+      complexity: "Medium",
+      technologies: ["React", "Node.js", "MongoDB", "Stripe", "SendGrid", "QR Code"],
+      metrics: [
+        { value: "500+", label: "Events/Year" },
+        { value: "50K+", label: "Attendees" },
+        { value: "98%", label: "Check-in Rate" }],
+      year: "2022",
+      liveUrl: "https://example.com"
+    },
+    {
+      id: 11,
+      title: "Supply Chain Tracker",
+      description: "Real-time logistics and inventory management system with IoT integration tracking 100,000+ shipments monthly",
+      image: "https://img.rocket.new/generatedImages/rocket_gen_img_135ea089a-1764637482598.png",
+      imageAlt: "Warehouse interior with organized inventory shelves and worker using tablet showing supply chain tracking dashboard with shipment locations",
+      industry: "Logistics",
+      type: "Web Application",
+      complexity: "Enterprise",
+      technologies: ["React", "Java", "Oracle", "IoT", "Google Maps API", "Kafka"],
+      metrics: [
+        { value: "100K+", label: "Shipments" },
+        { value: "99.8%", label: "On-Time" },
+        { value: "25%", label: "Cost Reduction" }],
+      year: "2022",
+      liveUrl: "https://example.com"
+    },
+    {
+      id: 12,
+      title: "Social Media Dashboard",
+      description: "Multi-platform social media management tool with scheduling, analytics, and team collaboration features for agencies",
+      image: "https://img.rocket.new/generatedImages/rocket_gen_img_179a29bb3-1764669852473.png",
+      imageAlt: "Marketing professional analyzing social media metrics on multiple screens showing engagement graphs, post scheduler, and content calendar",
+      industry: "Marketing",
+      type: "Web Application",
+      complexity: "Complex",
+      technologies: ["React", "Node.js", "PostgreSQL", "Redis", "Social APIs", "Bull Queue"],
+      metrics: [
+        { value: "5K+", label: "Agencies" },
+        { value: "80%", label: "Time Saved" },
+        { value: "3x", label: "Engagement" }],
+      year: "2021",
+      liveUrl: "https://nexus-gamma-sable.vercel.app"
+    }];
 
 
   const stats = [

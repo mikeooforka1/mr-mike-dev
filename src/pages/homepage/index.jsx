@@ -18,19 +18,19 @@ const Homepage = () => {
   return (
     <>
       <Helmet>
-        <title>MikeDev Pro - Production-Ready Full-Stack Developer | React, Node.js Expert</title>
+        <title>Mr Mike Technologies - Production-Ready Full-Stack Developer | React, Node.js Expert</title>
         <meta 
           name="description" 
-          content="Senior Full-Stack Engineer specializing in scalable web applications. 8+ years building production-grade solutions for startups and enterprises. React, Node.js, AWS expert." 
+          content="Senior Full-Stack Engineer specializing in scalable web applications. 8+ years building production-grade solutions for startups and enterprises. React, Node.js, AWS expert at Mr Mike Technologies." 
         />
         <meta 
           name="keywords" 
-          content="full-stack developer, React developer, Node.js expert, web application development, scalable solutions, startup CTO, technical consultant" 
+          content="Mr Mike Technologies, full-stack developer, React developer, Node.js expert, web application development, scalable solutions, startup CTO, technical consultant" 
         />
-        <meta property="og:title" content="MikeDev Pro - Production-Ready Full-Stack Developer" />
+        <meta property="og:title" content="Mr Mike Technologies - Production-Ready Full-Stack Developer" />
         <meta 
           property="og:description" 
-          content="Senior Full-Stack Engineer building scalable solutions for growth-stage startups and enterprise clients." 
+          content="Senior Full-Stack Engineer building scalable solutions for growth-stage startups and enterprise clients at Mr Mike Technologies." 
         />
         <meta property="og:type" content="website" />
         <link rel="canonical" href="https://mikedev.pro/homepage" />
@@ -46,7 +46,7 @@ const Homepage = () => {
             <div className="flex-shrink-0 w-full md:w-1/2 flex justify-center">
               <img
                 src="/assets/images/my-pic3.png"
-                alt="Mr. Mike DEV - Software Developer Promo"
+                alt="Mr Mike Technologies - Software Developer Promo"
                 className="rounded-2xl shadow-2xl max-w-xs md:max-w-md border-4 border-blue-700"
               />
             </div>
@@ -56,7 +56,7 @@ const Homepage = () => {
                 Unlock Your Digital Potential
               </h2>
               <p className="text-lg md:text-xl text-blue-100 mb-6 max-w-xl">
-                Work with <span className="font-bold text-primary">Mr. Mike DEV</span> – a results-driven Software Developer specializing in scalable web & mobile solutions, cloud deployments, and technical mentorship.
+                Work with <span className="font-bold text-primary">Mr Mike Technologies</span> – a results-driven Software Developer specializing in scalable web & mobile solutions, cloud deployments, and technical mentorship.
               </p>
               <ul className="text-blue-200 text-base md:text-lg mb-6 space-y-2">
                 <li>• Web & Mobile Development</li>

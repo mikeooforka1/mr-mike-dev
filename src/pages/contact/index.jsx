@@ -13,12 +13,12 @@ const Contact = () => {
   return (
     <>
       <Helmet>
-        <title>Contact - Start Your Project | MikeDev Pro</title>
+        <title>Contact - Start Your Project | Mr Mike Technologies</title>
         <meta 
           name="description" 
-          content="Ready to start your project? Contact MR MIKE for full-stack development services. Get in touch for web applications, technical consulting, and production-ready solutions." 
+          content="Ready to start your project? Contact Mr Mike Technologies for full-stack development services. Get in touch for web applications, technical consulting, and production-ready solutions." 
         />
-        <meta name="keywords" content="contact developer, hire full-stack developer, project inquiry, web development consultation, technical consulting" />
+        <meta name="keywords" content="contact developer, hire full-stack developer, project inquiry, web development consultation, technical consulting, Mr Mike Technologies" />
       </Helmet>
 
       <div className="min-h-screen bg-background">

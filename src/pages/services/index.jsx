@@ -272,8 +272,8 @@ const Services = () => {
   return (
     <>
       <Helmet>
-        <title>Services - MikeDev Pro | Full-Stack Development & Technical Consulting</title>
-        <meta name="description" content="Professional full-stack development services for startups and agencies. Scalable architecture, performance optimization, and reliable technical consulting." />
+        <title>Services - Mr Mike Technologies | Full-Stack Development & Technical Consulting</title>
+        <meta name="description" content="Professional full-stack development services for startups and agencies. Scalable architecture, performance optimization, and reliable technical consulting by Mr Mike Technologies." />
       </Helmet>
       <div className="min-h-screen bg-background">
         <Header />
@@ -304,7 +304,36 @@ const Services = () => {
                 ))}
               </div>
             </section>
+ <section className="mb-16 md:mb-24">
+              <div className="text-center max-w-3xl mx-auto mb-12 md:mb-16">
+                <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold font-heading text-foreground mb-4 md:mb-6">
+                  Project Investment
+                </h2>
+                <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
+                  Transparent pricing based on project scope and complexity. Every engagement includes clear deliverables, timeline commitments, and post-launch support.
+                </p>
+              </div>
 
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+                {pricingPackages?.map((pkg, index) => (
+                  <PricingCard key={index} {...pkg} />
+                ))}
+              </div>
+
+              <div className="mt-8 md:mt-12 p-6 md:p-8 bg-card border border-border rounded-2xl">
+                <div className="flex flex-col md:flex-row items-start md:items-center gap-4">
+                  <Icon name="Info" size={24} color="var(--color-primary)" className="flex-shrink-0" />
+                  <div className="flex-1 min-w-0">
+                    <h3 className="text-lg md:text-xl font-bold text-foreground mb-2">
+                      Custom Project Estimation
+                    </h3>
+                    <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
+                      Every project is unique. These ranges provide general guidance, but I'll provide a detailed estimate after understanding your specific requirements during our discovery call.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </section>
             <section className="mb-16 md:mb-24">
               <div className="text-center max-w-3xl mx-auto mb-12 md:mb-16">
                 <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold font-heading text-foreground mb-4 md:mb-6">
@@ -346,36 +375,7 @@ const Services = () => {
               </div>
             </section>
 
-            <section className="mb-16 md:mb-24">
-              <div className="text-center max-w-3xl mx-auto mb-12 md:mb-16">
-                <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold font-heading text-foreground mb-4 md:mb-6">
-                  Project Investment
-                </h2>
-                <p className="text-base md:text-lg text-muted-foreground leading-relaxed">
-                  Transparent pricing based on project scope and complexity. Every engagement includes clear deliverables, timeline commitments, and post-launch support.
-                </p>
-              </div>
-
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
-                {pricingPackages?.map((pkg, index) => (
-                  <PricingCard key={index} {...pkg} />
-                ))}
-              </div>
-
-              <div className="mt-8 md:mt-12 p-6 md:p-8 bg-card border border-border rounded-2xl">
-                <div className="flex flex-col md:flex-row items-start md:items-center gap-4">
-                  <Icon name="Info" size={24} color="var(--color-primary)" className="flex-shrink-0" />
-                  <div className="flex-1 min-w-0">
-                    <h3 className="text-lg md:text-xl font-bold text-foreground mb-2">
-                      Custom Project Estimation
-                    </h3>
-                    <p className="text-sm md:text-base text-muted-foreground leading-relaxed">
-                      Every project is unique. These ranges provide general guidance, but I'll provide a detailed estimate after understanding your specific requirements during our discovery call.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </section>
+           
 
             <section className="mb-16 md:mb-24">
               <div className="text-center max-w-3xl mx-auto mb-12 md:mb-16">

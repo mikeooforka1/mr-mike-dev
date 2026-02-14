@@ -27,17 +27,21 @@ const Header = () => {
           <Link 
             to="/homepage" 
             className="flex items-center gap-x-2 sm:gap-x-3 md:gap-x-4 transition-transform duration-300 hover:scale-105"
+            style={{ minHeight: '56px' }}
           >
-            <div className="flex items-center justify-center w-8 h-8 sm:w-10 sm:h-10 rounded-lg bg-primary/10">
-              <Icon name="Code2" size={20} color="var(--color-primary)" />
+            {/* Icon: hidden on desktop, visible and larger on mobile */}
+            <div className="flex items-center justify-center w-12 h-12 rounded-lg bg-primary/10 lg:hidden">
+              <Icon name="Code2" size={32} color="var(--color-primary)" />
             </div>
+            {/* Image: always visible */}
             <img
               src="/assets/images/my-pic6.png"
-              alt="Mr. Mike DEV"
-              className="w-8 h-8 sm:w-9 sm:h-9 md:w-11 md:h-11 rounded-full object-cover border-2 border-primary shadow-sm"
+              alt="Mr Mike Technologies"
+              className="w-10 h-10 sm:w-11 sm:h-11 md:w-12 md:h-12 rounded-full object-cover border-2 border-primary shadow-sm"
+              style={{ marginTop: '0px' }}
             />
             <span className="text-base sm:text-lg md:text-xl font-bold font-heading text-foreground whitespace-nowrap">
-              MikeDev Pro
+              Mr Mike Technologies
             </span>
           </Link>
 
@@ -100,9 +104,22 @@ const Header = () => {
           {/* Slide-in Menu */}
           <div className="absolute top-0 right-0 w-full max-w-xs sm:max-w-sm h-full bg-card shadow-lg animate-slide-in-right">
             <div className="flex items-center justify-between h-16 px-4 border-b border-border">
-              <span className="text-lg font-bold font-heading text-foreground">
-                Menu
-              </span>
+              <Link 
+                to="/homepage" 
+                className="flex items-center gap-x-2"
+                style={{ minHeight: '56px' }}
+              >
+                {/* Icon: visible and larger on mobile menu */}
+                <div className="flex items-center justify-center w-12 h-12 rounded-lg bg-primary/10">
+                  <Icon name="Code2" size={32} color="var(--color-primary)" />
+                </div>
+                <img
+                  src="/assets/images/my-pic6.png"
+                  alt="Mr Mike Technologies"
+                  className="w-10 h-10 rounded-full object-cover border-2 border-primary shadow-sm"
+                  style={{ marginTop: '0px' }}
+                />
+              </Link>
               <button
                 onClick={toggleMobileMenu}
                 className="p-2 rounded-lg text-foreground hover:bg-muted transition-colors duration-300"

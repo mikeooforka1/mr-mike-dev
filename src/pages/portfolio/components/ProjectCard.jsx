@@ -87,19 +87,13 @@ const ProjectCard = ({ project }) => {
                 href={project?.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 rounded-lg bg-muted hover:bg-primary hover:text-primary-foreground transition-all duration-300"
+                className="p-2 rounded-lg bg-muted hover:bg-primary hover:text-primary-foreground transition-all duration-300 flex items-center gap-1"
                 aria-label="View live project"
               >
                 <Icon name="ExternalLink" size={16} />
+                <span className="text-xs font-medium">view Project</span>
               </a>
             )}
-            <Link
-              to={`/portfolio/${project?.id}`}
-              className="flex items-center gap-2 px-4 py-2 rounded-lg bg-primary text-primary-foreground hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300 text-sm font-medium"
-            >
-              <span>View Case Study</span>
-              <Icon name="ArrowRight" size={16} />
-            </Link>
           </div>
         </div>
       </div>

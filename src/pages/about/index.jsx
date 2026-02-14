@@ -19,19 +19,19 @@ const About = () => {
   return (
     <>
       <Helmet>
-        <title>About MR MIKE - Full-Stack Developer | MikeDev Pro</title>
+        <title>About MR MIKE - Full-Stack Developer | Mr Mike Technologies</title>
         <meta
           name="description"
-          content="Learn about Oforka Michael Chinonso (MR MIKE), a production-ready full-stack developer who bridges technical excellence with business acumen. Discover my journey, philosophy, and approach to building scalable solutions."
+          content="Learn about Oforka Michael Chinonso (MR MIKE), a production-ready full-stack developer who bridges technical excellence with business acumen. Discover my journey, philosophy, and approach to building scalable solutions at Mr Mike Technologies."
         />
         <meta
           name="keywords"
-          content="full-stack developer, React developer, Node.js developer, web development, software engineer, technical consultant, startup developer, production-ready solutions"
+          content="Mr Mike Technologies, full-stack developer, React developer, Node.js developer, web development, software engineer, technical consultant, startup developer, production-ready solutions"
         />
-        <meta property="og:title" content="About MR MIKE - Full-Stack Developer | MikeDev Pro" />
+        <meta property="og:title" content="About MR MIKE - Full-Stack Developer | Mr Mike Technologies" />
         <meta
           property="og:description"
-          content="Production-ready problem solver bridging technical excellence with business acumen. Building scalable solutions for growth-stage startups and enterprise clients."
+          content="Production-ready problem solver bridging technical excellence with business acumen. Building scalable solutions for growth-stage startups and enterprise clients at Mr Mike Technologies."
         />
         <meta property="og:type" content="website" />
         <link rel="canonical" href="https://mikedev.pro/about" />
@@ -56,7 +56,7 @@ const About = () => {
               <div className="relative group">
                 <img
                   src="/assets/images/my-pic6.png"
-                  alt="Mr. Mike DEV"
+                  alt="Mr Mike Technologies"
                   className="rounded-2xl shadow-2xl max-w-xs md:max-w-sm border-4 border-cyan-500/60 group-hover:scale-105 transition-transform duration-300"
                 />
                 {/* Badge */}
@@ -69,7 +69,7 @@ const About = () => {
             {/* Text Content */}
             <div className="flex flex-col items-center md:items-start text-center md:text-left w-full md:w-2/3">
               <h2 className="text-4xl md:text-5xl font-extrabold text-white mb-4 drop-shadow-xl tracking-tight">
-                Meet <span className="text-cyan-400">Mr. Mike DEV</span>
+                Meet <span className="text-cyan-400">Mr Mike Technologies</span>
               </h2>
               <div className="w-16 h-1 bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 rounded-full mb-6"></div>
               <p className="text-xl md:text-2xl text-blue-100 mb-8 max-w-2xl font-medium leading-relaxed">
@@ -118,7 +118,7 @@ const About = () => {
                 <div className="absolute -inset-2 rounded-2xl bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 blur-md opacity-60 animate-gradient-x"></div>
                 <img
                   src="/assets/images/my-pic2.jpg"
-                  alt="Mr. Mike DEV Journey"
+                  alt="Mr Mike Technologies Journey"
                   className="relative rounded-2xl shadow-2xl border-4 border-cyan-500/70 object-cover w-full max-w-lg md:max-w-3xl h-72 md:h-96 mx-auto"
                   style={{ objectPosition: 'center' }}
                 />
