@@ -1,4 +1,10 @@
 # https://www.robotstxt.org/robotstxt.html
+# Portfolio: Mr Mike Technology Innovations
+
 User-agent: *
-Disallow:
-    
+Allow: /
+Disallow: /private/
+Disallow: /admin/
+
+# Point search engines to your sitemap
+Sitemap: https://mr-mike-dev.vercel.app/sitemap.xml
