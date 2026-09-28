@@ -18,7 +18,7 @@ const Footer = () => {
     { icon: 'Github', url: 'https://github.com', label: 'GitHub' },
     { icon: 'Linkedin', url: 'https://linkedin.com', label: 'LinkedIn' },
     { icon: 'Twitter', url: 'https://twitter.com', label: 'Twitter' },
-    { icon: 'Mail', url: 'mailto:contact@mikedev.pro', label: 'Email' }
+    { icon: 'Mail', url: 'mailto:mikeoforka7@gmail.com', label: 'Email' }
   ];
 
   return (
@@ -105,11 +105,11 @@ const Footer = () => {
             </div>
             <div className="space-y-2">
               <a
-                href="mailto:contact@mikedev.pro"
+                href="mailto:mikeoforka7@gmail.com"
                 className="flex items-center gap-2 text-sm text-muted-foreground hover:text-primary transition-colors duration-300"
               >
                 <Icon name="Mail" size={16} />
-                <span>contact@mikedev.pro</span>
+                <span>mikeoforka7@gmail.com</span>
               </a>
               <div className="flex items-center gap-2 text-sm text-success">
                 <div className="w-2 h-2 rounded-full bg-success animate-pulse-glow" />

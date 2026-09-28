@@ -5,10 +5,10 @@ import Button from '../../../components/ui/Button';
 
 const CTASection = () => {
   const socialLinks = [
-    { icon: "Github", url: "https://github.com", label: "GitHub", handle: "@mikedev" },
+    { icon: "Github", url: "https://github.com", label: "GitHub", handle: "@mikeooforka1" },
     { icon: "Linkedin", url: "https://linkedin.com", label: "LinkedIn", handle: "Oforka Michael" },
     { icon: "Twitter", url: "https://twitter.com", label: "Twitter", handle: "@mikedev_pro" },
-    { icon: "Mail", url: "mailto:contact@mikedev.pro", label: "Email", handle: "contact@mikedev.pro" }
+    { icon: "Mail", url: "mailto:contact@mikedev.pro", label: "Email", handle: "mikeoforka7@gmail.com" }
   ];
 
   return (

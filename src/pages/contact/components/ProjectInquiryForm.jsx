@@ -22,6 +22,7 @@ const ProjectInquiryForm = () => {
   const [errors, setErrors] = useState({});
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitSuccess, setSubmitSuccess] = useState(false);
+  const [submitError, setSubmitError] = useState('');
 
   const projectTypes = [
     { value: 'web-app', label: 'Web Application Development' },
@@ -102,37 +103,69 @@ const ProjectInquiryForm = () => {
     }
 
     setIsSubmitting(true);
+    setSubmitError('');
 
-    // Simulate API call
-    await new Promise(resolve => setTimeout(resolve, 2000));
+    try {
+      const response = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json'
+        },
+        body: JSON.stringify({
+          access_key: 'f1d6166a-9c1f-4337-9491-d6bacdd3d70f',
+          subject: `New Project Inquiry from ${formData.fullName}`,
+          from_name: formData.fullName,
+          name: formData.fullName,
+          email: formData.email,
+          phone: formData.phone || 'Not provided',
+          company: formData.company || 'Not provided',
+          project_type: formData.projectType,
+          budget_range: formData.budget,
+          timeline: formData.timeline,
+          message: formData.description,
+          referral_source: formData.hearAbout || 'Not provided',
+          newsletter_subscription: formData.newsletter ? 'Yes' : 'No'
+        })
+      });
 
-    setIsSubmitting(false);
-    setSubmitSuccess(true);
+      const result = await response.json();
 
-    // Reset form
-    setFormData({
-      fullName: '',
-      email: '',
-      phone: '',
-      company: '',
-      projectType: '',
-      budget: '',
-      timeline: '',
-      description: '',
-      hearAbout: '',
-      newsletter: false
-    });
+      if (result.success) {
+        setSubmitSuccess(true);
+        setFormData({
+          fullName: '',
+          email: '',
+          phone: '',
+          company: '',
+          projectType: '',
+          budget: '',
+          timeline: '',
+          description: '',
+          hearAbout: '',
+          newsletter: false
+        });
 
-    // Reset success message after 5 seconds
-    setTimeout(() => {
-      setSubmitSuccess(false);
-    }, 5000);
+        setTimeout(() => {
+          setSubmitSuccess(false);
+        }, 5000);
+      } else {
+        setSubmitError(result.message || 'Something went wrong while sending the form. Please try again.');
+      }
+    } catch (err) {
+      setSubmitError('Unable to connect to the mail server. Please try again later.');
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const handleChange = (field, value) => {
     setFormData(prev => ({ ...prev, [field]: value }));
     if (errors?.[field]) {
       setErrors(prev => ({ ...prev, [field]: '' }));
+    }
+    if (submitError) {
+      setSubmitError('');
     }
   };
 
@@ -172,6 +205,14 @@ const ProjectInquiryForm = () => {
           Fill out the form below with your project details. The more information you provide, the better I can understand your needs and provide an accurate proposal.
         </p>
       </div>
+
+      {submitError && (
+        <div className="mb-6 p-4 rounded-lg bg-destructive/10 border border-destructive/20 text-destructive text-sm flex items-center gap-2">
+          <Icon name="AlertCircle" size={18} className="flex-shrink-0" />
+          <span>{submitError}</span>
+        </div>
+      )}
+
       <form onSubmit={handleSubmit} className="space-y-6">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-6">
           <Input
@@ -286,42 +327,48 @@ const ProjectInquiryForm = () => {
           />
         </div>
 
-        <div className="flex flex-col sm:flex-row gap-4 pt-4">
-          <Button
-            type="submit"
-            variant="default"
-            size="lg"
-            loading={isSubmitting}
-            iconName="Send"
-            iconPosition="right"
-            fullWidth
-          >
-            {isSubmitting ? 'Submitting...' : 'Submit Project Inquiry'}
-          </Button>
-          <Button
-            type="button"
-            variant="outline"
-            size="lg"
-            onClick={() => {
-              setFormData({
-                fullName: '',
-                email: '',
-                phone: '',
-                company: '',
-                projectType: '',
-                budget: '',
-                timeline: '',
-                description: '',
-                hearAbout: '',
-                newsletter: false
-              });
-              setErrors({});
-            }}
-            iconName="RotateCcw"
-            iconPosition="left"
-          >
-            Reset Form
-          </Button>
+        <div className="flex flex-col sm:flex-row gap-4 pt-4 w-full">
+          <div className="flex-1 min-w-0">
+            <Button
+              type="submit"
+              variant="default"
+              size="lg"
+              loading={isSubmitting}
+              iconName="Send"
+              iconPosition="right"
+              fullWidth
+            >
+              {isSubmitting ? 'Submitting...' : 'Submit Project Inquiry'}
+            </Button>
+          </div>
+          <div className="flex-1 min-w-0">
+            <Button
+              type="button"
+              variant="outline"
+              size="lg"
+              onClick={() => {
+                setFormData({
+                  fullName: '',
+                  email: '',
+                  phone: '',
+                  company: '',
+                  projectType: '',
+                  budget: '',
+                  timeline: '',
+                  description: '',
+                  hearAbout: '',
+                  newsletter: false
+                });
+                setErrors({});
+                setSubmitError('');
+              }}
+              iconName="RotateCcw"
+              iconPosition="left"
+              fullWidth
+            >
+              Reset Form
+            </Button>
+          </div>
         </div>
 
         <div className="p-4 rounded-lg bg-muted/50 border border-border">

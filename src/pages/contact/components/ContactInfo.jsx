@@ -6,15 +6,15 @@ const ContactInfo = () => {
     {
       icon: 'Mail',
       label: 'Email',
-      value: 'contact@mikedev.pro',
-      href: 'mailto:contact@mikedev.pro',
+      value: 'mikeoforka7@gmail.com',
+      href: 'mailto:mikeoforka7@gmail.com',
       description: 'Primary contact method - Response within 24 hours'
     },
     {
       icon: 'Phone',
       label: 'Phone',
-      value: '+1 (555) 123-4567',
-      href: 'tel:+15551234567',
+      value: '+234 9040744911',
+      href: 'tel:+2349040744911',
       description: 'Available Mon-Fri, 9 AM - 6 PM EST'
     },
     {
