@@ -37,6 +37,7 @@ const Header = () => {
             <img
               src="/assets/images/my-pic6.png"
               alt="Mr Mike Technologies"
+              fetchPriority="high"
               className="w-10 h-10 sm:w-11 sm:h-11 md:w-12 md:h-12 rounded-full object-cover border-2 border-primary shadow-sm"
               style={{ marginTop: '0px' }}
             />
@@ -116,6 +117,7 @@ const Header = () => {
                 <img
                   src="/assets/images/my-pic6.png"
                   alt="Mr Mike Technologies"
+                  fetchPriority="high"
                   className="w-10 h-10 rounded-full object-cover border-2 border-primary shadow-sm"
                   style={{ marginTop: '0px' }}
                 />

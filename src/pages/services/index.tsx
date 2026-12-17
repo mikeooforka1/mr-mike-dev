@@ -317,6 +317,15 @@ const Services = () => {
       <Helmet>
         <title>Services - Mr Mike Technologies | Full-Stack Development & Technical Consulting</title>
         <meta name="description" content="Professional full-stack development services for startups and agencies. Scalable architecture, performance optimization, and reliable technical consulting by Mr Mike Technologies." />
+        <meta name="author" content="Oforka Michael Chinonso" />
+        <meta property="og:site_name" content="Mr Mike Technologies" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Software Development Services | Mr Mike Technologies" />
+        <meta property="og:description" content="Full-stack development, scalable system architecture, performance optimization, and technical consulting for businesses." />
+        <meta property="og:url" content="https://mr-mike-dev.vercel.app/services" />
+        <meta property="og:image" content="https://mr-mike-dev.vercel.app/assets/images/my-pic6.png" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <link rel="canonical" href="https://mr-mike-dev.vercel.app/services" />
       </Helmet>
       <div className="min-h-screen bg-background">
         <Header />

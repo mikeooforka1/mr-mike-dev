@@ -109,6 +109,8 @@ const HeroSection = () => {
               <Image
                 src={currentProject?.image}
                 alt={currentProject?.imageAlt}
+                loading="eager"
+                fetchPriority="high"
                 className="w-full h-full object-cover" />
 
               <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />

@@ -61,6 +61,15 @@ const TechnicalBlog = () => {
         <title>{selectedArticle ? `${selectedArticle.title} | Mr Mike Technologies` : 'Technical Blog | Mr Mike Technologies'}</title>
         <meta name="description" content="Expert insights on React, Node.js, system architecture, and production-grade development. Learn from real-world implementations and industry best practices." />
         <meta name="keywords" content="React tutorials, Node.js guides, web development, system architecture, performance optimization, technical blog" />
+        <meta name="author" content="Oforka Michael Chinonso" />
+        <meta property="og:site_name" content="Mr Mike Technologies" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content={selectedArticle ? `${selectedArticle.title} | Mr Mike Technologies` : 'Technical Blog | Mr Mike Technologies'} />
+        <meta property="og:description" content="Practical articles on React, Node.js, web development, system architecture, and software performance." />
+        <meta property="og:url" content="https://mr-mike-dev.vercel.app/technical-blog" />
+        <meta property="og:image" content="https://mr-mike-dev.vercel.app/assets/images/my-pic6.png" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <link rel="canonical" href="https://mr-mike-dev.vercel.app/technical-blog" />
       </Helmet>
       <div className="min-h-screen bg-background">
         <Header />

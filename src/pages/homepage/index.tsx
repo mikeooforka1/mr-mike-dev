@@ -18,22 +18,25 @@ const Homepage = () => {
   return (
     <>
       <Helmet>
-        <title>Mr Mike Technologies - Production-Ready Full-Stack Developer | React, Node.js Expert</title>
+        <title>Mr Mike Technologies | Full-Stack Software Developer in Nigeria</title>
         <meta 
           name="description" 
-          content="Senior Full-Stack Engineer specializing in scalable web applications. 8+ years building production-grade solutions for startups and enterprises. React, Node.js, AWS expert at Mr Mike Technologies." 
+          content="Oforka Michael Chinonso (Mr Mike) is a full-stack software developer in Nigeria building scalable web applications, custom software, and cloud solutions for businesses."
         />
-        <meta 
-          name="keywords" 
-          content="Mr Mike Technologies, full-stack developer, React developer, Node.js expert, web application development, scalable solutions, startup CTO, technical consultant" 
-        />
-        <meta property="og:title" content="Mr Mike Technologies - Production-Ready Full-Stack Developer" />
+        <meta name="author" content="Oforka Michael Chinonso" />
+        <meta property="og:site_name" content="Mr Mike Technologies" />
+        <meta property="og:locale" content="en_NG" />
+        <meta property="og:title" content="Mr Mike Technologies | Full-Stack Software Developer in Nigeria" />
         <meta 
           property="og:description" 
-          content="Senior Full-Stack Engineer building scalable solutions for growth-stage startups and enterprise clients at Mr Mike Technologies." 
+          content="Scalable web applications, custom software, and cloud solutions by Oforka Michael Chinonso."
         />
         <meta property="og:type" content="website" />
-        <link rel="canonical" href="https://mikedev.pro/homepage" />
+        <meta property="og:url" content="https://mr-mike-dev.vercel.app/" />
+        <meta property="og:image" content="https://mr-mike-dev.vercel.app/assets/images/my-pic6.png" />
+        <meta property="og:image:alt" content="Oforka Michael Chinonso, full-stack software developer" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <link rel="canonical" href="https://mr-mike-dev.vercel.app/" />
       </Helmet>
 
       <div className="min-h-screen bg-background">

@@ -22,23 +22,20 @@ const Portfolio = () => {
   const projects = [
     {
       id: 1,
-      title: "Sode Professional Community",
-      description: "A modern social platform for professionals to connect, collaborate, and share industry insights. Sode enables networking, knowledge exchange, and community-driven growth with robust privacy and engagement features.",
-      image: "/assets/images/sode-logo.jpg",
-      imageAlt: "Sode Professional Community Logo - vibrant purple logo representing professional networking and collaboration",
-      industry: "Community",
+      title: "CampusNestAfrica",
+      description: "A school platfrom built to accomodate so many school just in one system",
+      image: "/assets/images/school_logo-1754996036714.jpg",
+      imageAlt: "Illustrated CampusNestAfrica multi-school platform with connected school workspaces and centralized administration",
+      industry: "Education",
       type: "Web Application",
       complexity: "Enterprise",
-      technologies: ["React", "Node.js", "PostgreSQL", "Redis", "AWS", "WebSockets"],
+      technologies: ["React", "Java", "Express", "IoT", "Google Maps API", "MongoDb","Node.js"],
       metrics: [
-        { value: "100K+", label: "Active Members" },
-        { value: "99.9%", label: "Uptime" },
-        { value: "1s", label: "Avg Response Time" }
-      ],
-      year: "2024",
-      featured: true,
-      isNew: true,
-      liveUrl: "https://sode5699.vercel.app"
+        { value: "100K+", label: "Shipments" },
+        { value: "99.8%", label: "On-Time" },
+        { value: "25%", label: "Cost Reduction" }],
+      year: "2022",
+      liveUrl: "https://campusnestafrica.vercel.app"
     },
     {
       id: 2,
@@ -198,20 +195,23 @@ const Portfolio = () => {
     },
     {
       id: 11,
-      title: "CampusNestAfrica",
-      description: "A school platfrom built to accomodate so many school just in one system",
-      image: "/assets/images/campusnest.png",
-      imageAlt: "Illustrated CampusNestAfrica multi-school platform with connected school workspaces and centralized administration",
-      industry: "Education",
+      title: "Sode Professional Community",
+      description: "A modern social platform for professionals to connect, collaborate, and share industry insights. Sode enables networking, knowledge exchange, and community-driven growth with robust privacy and engagement features.",
+      image: "/assets/images/sode-logo.jpg",
+      imageAlt: "Sode Professional Community Logo - vibrant purple logo representing professional networking and collaboration",
+      industry: "Community",
       type: "Web Application",
       complexity: "Enterprise",
-      technologies: ["React", "Java", "Express", "IoT", "Google Maps API", "MongoDb","Node.js"],
+      technologies: ["React", "Node.js", "PostgreSQL", "Redis", "AWS", "WebSockets"],
       metrics: [
-        { value: "100K+", label: "Shipments" },
-        { value: "99.8%", label: "On-Time" },
-        { value: "25%", label: "Cost Reduction" }],
-      year: "2022",
-      liveUrl: "https://campusnestafrica.vercel.app"
+        { value: "100K+", label: "Active Members" },
+        { value: "99.9%", label: "Uptime" },
+        { value: "1s", label: "Avg Response Time" }
+      ],
+      year: "2024",
+      featured: true,
+      isNew: true,
+      liveUrl: "https://sode5699.vercel.app"
     },
     {
       id: 12,
@@ -312,8 +312,17 @@ const Portfolio = () => {
   return (
     <>
       <Helmet>
-        <title>Portfolio - Production-Ready Projects | MikeDev Pro</title>
-        <meta name="description" content="Explore 50+ production-grade projects delivering measurable business impact. Case studies showcasing full-stack development expertise across FinTech, Healthcare, E-Commerce, and more." />
+        <title>Software Development Portfolio | Mr Mike Technologies</title>
+        <meta name="description" content="Explore web applications and software projects built by Oforka Michael Chinonso, including education platforms, business tools, and custom digital products." />
+        <meta name="author" content="Oforka Michael Chinonso" />
+        <meta property="og:site_name" content="Mr Mike Technologies" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Software Development Portfolio | Mr Mike Technologies" />
+        <meta property="og:description" content="Selected web applications and software projects built by full-stack developer Oforka Michael Chinonso." />
+        <meta property="og:url" content="https://mr-mike-dev.vercel.app/portfolio" />
+        <meta property="og:image" content="https://mr-mike-dev.vercel.app/assets/images/my-pic6.png" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <link rel="canonical" href="https://mr-mike-dev.vercel.app/portfolio" />
       </Helmet>
       <Header />
       <main className="min-h-screen bg-background pt-16">

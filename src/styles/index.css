@@ -1,3 +1,7 @@
+html {
+  scroll-behavior: smooth;
+}
+
 @keyframes scroll-infinite {
   0% {
     transform: translateX(0);
@@ -66,6 +70,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
   .animate-scroll-infinite,
   .animate-pulse-glow,
   .animate-slide-in-right {

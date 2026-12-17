@@ -92,6 +92,15 @@ const Contact = () => {
           content="Ready to start your project? Contact Mr Mike Technologies for full-stack development services. Get in touch for web applications, technical consulting, and production-ready solutions." 
         />
         <meta name="keywords" content="contact developer, hire full-stack developer, project inquiry, web development consultation, technical consulting, Mr Mike Technologies" />
+        <meta name="author" content="Oforka Michael Chinonso" />
+        <meta property="og:site_name" content="Mr Mike Technologies" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Contact Mr Mike Technologies | Start a Software Project" />
+        <meta property="og:description" content="Contact Oforka Michael Chinonso about full-stack development, web applications, and technical consulting." />
+        <meta property="og:url" content="https://mr-mike-dev.vercel.app/contact" />
+        <meta property="og:image" content="https://mr-mike-dev.vercel.app/assets/images/my-pic6.png" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <link rel="canonical" href="https://mr-mike-dev.vercel.app/contact" />
       </Helmet>
 
       <div className="min-h-screen bg-background">

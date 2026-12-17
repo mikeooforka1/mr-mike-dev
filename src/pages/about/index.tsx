@@ -34,7 +34,12 @@ const About = () => {
           content="Production-ready problem solver bridging technical excellence with business acumen. Building scalable solutions for growth-stage startups and enterprise clients at Mr Mike Technologies."
         />
         <meta property="og:type" content="website" />
-        <link rel="canonical" href="https://mikedev.pro/about" />
+        <meta property="og:site_name" content="Mr Mike Technologies" />
+        <meta property="og:locale" content="en_NG" />
+        <meta property="og:url" content="https://mr-mike-dev.vercel.app/about" />
+        <meta property="og:image" content="https://mr-mike-dev.vercel.app/assets/images/my-pic6.png" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <link rel="canonical" href="https://mr-mike-dev.vercel.app/about" />
       </Helmet>
 
       <div className="min-h-screen bg-background">
